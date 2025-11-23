@@ -1,10 +1,10 @@
-# PredictStox - Stock Forecasting Demo
+# PredictStox - Stock Forecasting
 
-## 📈 Live Demo
-**[View Live Demo](https://neellohitdasgupta.github.io/PredictStox/)**
+## 📈 Live
+**[View Live](https://neellohitdasgupta.github.io/PredictStox/)**
 
 ## Overview
-PredictStox is an advanced stock forecasting system that demonstrates LSTM/RNN neural network capabilities for predicting stock prices. This interactive demo showcases real-time data visualization and prediction algorithms.
+PredictStox is an advanced stock forecasting system that demonstrates LSTM/RNN neural network capabilities for predicting stock prices. This interactive project showcases real-time data visualization and prediction algorithms.
 
 ## 🚀 Features
 - **Interactive Charts**: Real-time stock price visualization using Plotly.js
@@ -190,4 +190,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - GitHub: [Neellohitdasgupta](https://github.com/Neellohitdasgupta)
 
 ---
+
 *Built with 📈 for smarter investment insights through AI-powered forecasting*
